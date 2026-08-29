@@ -15,7 +15,7 @@ Note: If you are using PostgreSQL then restore the backup file of the <a href="h
 
 ## Schema Diagram
 
-![Schema Diagram](https://github.com/abdus02786-bit/Pizza-Place-Sales/assets/75924699/08a724e2-490b-4e48-bc85-d9aeffea5d85)
+![Schema Diagram](https://github.com/abdus02786-bit/Pizza-Place-Sales/blob/main/pizza_store_schema.png)
 
 <!-- ## Usage
 
