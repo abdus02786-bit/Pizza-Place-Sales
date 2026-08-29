@@ -9,13 +9,13 @@ This project uses SQL to analyze the dataset of a Pizza Store. The goal of the p
 To run this project on your machine you need to install any SQL supported DBMS then follow the steps below:
 1. Create a database.
 2. Create tables using the schema diagram provided below.
-3. Import csv files provided in the <a href="https://github.com/avishek09/Pizza-Place-Sales/tree/main/dataset">dataset</a> folder.
+3. Import csv files provided in the <a href="https://github.com/abdus02786-bit/Pizza-Place-Sales/tree/main/dataset">dataset</a> folder.
 
-Note: If you are using PostgreSQL then restore the backup file of the <a href="https://github.com/avishek09/Pizza-Place-Sales/blob/main/pizza_place_db_backup">database</a> and save yourself some time.
+Note: If you are using PostgreSQL then restore the backup file of the <a href="https://github.com/abdus02786-bit/Pizza-Place-Sales/blob/main/pizza_place_db_backup">database</a> and save yourself some time.
 
 ## Schema Diagram
 
-![Schema Diagram](https://github.com/avishek09/Pizza-Place-Sales/assets/75924699/08a724e2-490b-4e48-bc85-d9aeffea5d85)
+![Schema Diagram](https://github.com/abdus02786-bit/Pizza-Place-Sales/assets/75924699/08a724e2-490b-4e48-bc85-d9aeffea5d85)
 
 <!-- ## Usage
 
@@ -49,7 +49,7 @@ You can use this dataset to build your own project and practise your SQL skills.
 
 <!--## Questions Answered
 
-The following are few of the questions that are answered in the project (check out <a href="https://github.com/avishek09/Music-Store-Analysis/blob/main/QnA.txt">QnA.txt</a> file for the rest):
+The following are few of the questions that are answered in the project (check out <a href="https://github.com/abdus02786-bit/Music-Store-Analysis/blob/main/QnA.txt">QnA.txt</a> file for the rest):
 
 * What are the most popular genres of music?
 * What are the most popular artists?
